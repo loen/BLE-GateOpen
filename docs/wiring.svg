@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>BLE-GateOpen wiring: ESP32-C3 SuperMini, PC817 optocoupler and gate remote</title>
+  <rect x="0" y="0" width="720" height="400" fill="#ffffff"/>
+
+  <!-- ESP32-C3 -->
+  <rect x="20" y="50" width="180" height="230" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+  <text x="36" y="76" font-size="15" font-weight="600" fill="#3C3489">ESP32-C3 SuperMini</text>
+  <text x="192" y="114" font-size="13" text-anchor="end" fill="#3C3489">GPIO 10</text>
+  <text x="192" y="174" font-size="13" text-anchor="end" fill="#3C3489">G (GND)</text>
+  <text x="36" y="230" font-size="12" fill="#534AB7">built-in LED: GPIO 8</text>
+  <text x="36" y="248" font-size="12" fill="#534AB7">BLE scanner</text>
+
+  <!-- USB power -->
+  <rect x="20" y="320" width="180" height="44" rx="8" fill="#F1EFE8" stroke="#5F5E5A"/>
+  <text x="110" y="340" font-size="13" text-anchor="middle" fill="#444441">USB-C 5 V</text>
+  <text x="110" y="356" font-size="11" text-anchor="middle" fill="#5F5E5A">car socket, ideally ignition-switched</text>
+  <line x1="110" y1="320" x2="110" y2="286" stroke="#444441" stroke-width="1.5"/>
+  <polygon points="110,281 105,291 115,291" fill="#444441"/>
+
+  <!-- Resistor -->
+  <rect x="232" y="102" width="56" height="16" rx="2" fill="#F1EFE8" stroke="#5F5E5A"/>
+  <text x="260" y="94" font-size="12" text-anchor="middle" fill="#444441">100–150 Ω</text>
+
+  <!-- PC817 -->
+  <rect x="330" y="70" width="140" height="140" rx="6" fill="#F1EFE8" stroke="#5F5E5A"/>
+  <circle cx="346" cy="84" r="4" fill="#444441"/>
+  <text x="400" y="136" font-size="15" font-weight="600" text-anchor="middle" fill="#444441">PC817</text>
+  <text x="400" y="154" font-size="11" text-anchor="middle" fill="#5F5E5A">optocoupler</text>
+  <text x="342" y="114" font-size="12" fill="#444441">1</text>
+  <text x="342" y="174" font-size="12" fill="#444441">2</text>
+  <text x="458" y="114" font-size="12" text-anchor="end" fill="#444441">4</text>
+  <text x="458" y="174" font-size="12" text-anchor="end" fill="#444441">3</text>
+  <text x="352" y="200" font-size="10" fill="#5F5E5A">LED</text>
+  <text x="448" y="200" font-size="10" text-anchor="end" fill="#5F5E5A">photo-transistor</text>
+
+  <!-- Gate remote -->
+  <rect x="540" y="50" width="160" height="180" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+  <text x="620" y="76" font-size="15" font-weight="600" text-anchor="middle" fill="#712B13">Gate remote</text>
+  <text x="552" y="114" font-size="12" fill="#712B13">button pad A (+)</text>
+  <text x="552" y="174" font-size="12" fill="#712B13">button pad B (−)</text>
+  <text x="620" y="212" font-size="11" text-anchor="middle" fill="#993C1D">own battery</text>
+
+  <!-- Wires -->
+  <g stroke="#444441" stroke-width="1.5" fill="none">
+    <line x1="200" y1="110" x2="232" y2="110"/>
+    <line x1="288" y1="110" x2="330" y2="110"/>
+    <line x1="200" y1="170" x2="330" y2="170"/>
+    <line x1="470" y1="110" x2="540" y2="110"/>
+    <line x1="470" y1="170" x2="540" y2="170"/>
+  </g>
+
+  <!-- Isolation barrier -->
+  <g stroke="#993C1D" stroke-width="1" stroke-dasharray="5 4">
+    <line x1="400" y1="30" x2="400" y2="66"/>
+    <line x1="400" y1="214" x2="400" y2="250"/>
+  </g>
+  <text x="400" y="268" font-size="12" text-anchor="middle" fill="#993C1D">galvanic isolation – no common ground</text>
+  <text x="320" y="292" font-size="11" text-anchor="middle" fill="#534AB7">ESP side (3.3 V)</text>
+  <text x="500" y="292" font-size="11" text-anchor="middle" fill="#993C1D">remote side</text>
+
+  <!-- BLE beacons (wireless, at the gate) -->
+  <rect x="270" y="320" width="200" height="44" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+  <text x="370" y="340" font-size="13" font-weight="600" text-anchor="middle" fill="#085041">2× BLE beacon</text>
+  <text x="370" y="356" font-size="11" text-anchor="middle" fill="#0F6E56">mounted at the gate</text>
+  <line x1="270" y1="335" x2="210" y2="285" stroke="#0F6E56" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <polygon points="205,281 216,284 209,292" fill="#0F6E56"/>
+  <text x="230" y="322" font-size="11" text-anchor="end" fill="#0F6E56">BLE</text>
+
+  <!-- Gate controller (radio) -->
+  <rect x="540" y="320" width="160" height="44" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+  <text x="620" y="340" font-size="13" font-weight="600" text-anchor="middle" fill="#085041">Gate controller</text>
+  <text x="620" y="356" font-size="11" text-anchor="middle" fill="#0F6E56">radio receiver</text>
+  <line x1="620" y1="230" x2="620" y2="314" stroke="#0F6E56" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <polygon points="620,319 615,309 625,309" fill="#0F6E56"/>
+  <text x="628" y="272" font-size="11" fill="#0F6E56">radio</text>
+</svg>
