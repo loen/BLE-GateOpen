@@ -1,5 +1,7 @@
 # BLE-GateOpen
 
+[![Build](https://github.com/loen/BLE-GateOpen/actions/workflows/build.yml/badge.svg)](https://github.com/loen/BLE-GateOpen/actions/workflows/build.yml)
+
 Hands-free gate opener. BLE beacons are mounted at the entrance gate, and an
 ESP32-C3 sits in the car. When the car gets close enough to a beacon, the ESP32
 "presses" the button of the original gate remote through a PC817 optocoupler,
