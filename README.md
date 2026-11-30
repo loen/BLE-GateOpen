@@ -5,6 +5,11 @@ ESP32-C3 sits in the car. When the car gets close enough to a beacon, the ESP32
 "presses" the button of the original gate remote through a PC817 optocoupler,
 and the gate opens. No changes to the gate controller are needed.
 
+![Full kit: two BLE beacons, the ESP32-C3 board and the gate remote](docs/full-kit.jpg)
+
+*The full kit: two BLE beacons (left), the ESP32-C3 + PC817 board, and the gate
+remote with wires soldered to its button.*
+
 ## How it works
 
 ```mermaid
@@ -46,6 +51,11 @@ only once.
 ## Wiring
 
 ![Wiring diagram](docs/wiring.svg)
+
+<img src="docs/board-closeup.jpg" alt="Soldered board: ESP32-C3 SuperMini, PC817 and resistor on a perfboard" width="560">
+
+*The assembled board: ESP32-C3 SuperMini, series resistor and PC817 on a
+perfboard. The red and brown wires go to the remote's button.*
 
 | From | To |
 |---|---|
